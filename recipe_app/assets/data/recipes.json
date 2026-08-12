@@ -1,0 +1,201 @@
+[
+  {
+    "id": "r1",
+    "title": "Poulet Yassa",
+    "category": "Plat principal",
+    "imageUrl": "https://picsum.photos/seed/r1/800/600",
+    "prepTimeMinutes": 45,
+    "servings": 4,
+    "difficulty": "Moyen",
+    "description": "Un grand classique ouest-africain : poulet mariné au citron, oignons confits et moutarde, mijoté longuement.",
+    "ingredients": [
+      "1 poulet coupé en morceaux",
+      "6 gros oignons émincés",
+      "4 citrons (jus)",
+      "2 c. à soupe de moutarde",
+      "3 c. à soupe d'huile",
+      "2 piments (facultatif)",
+      "Sel, poivre, bouillon cube"
+    ],
+    "steps": [
+      "Faire mariner le poulet avec le jus de citron, la moutarde et les épices pendant 2h.",
+      "Faire griller le poulet mariné.",
+      "Faire revenir les oignons dans l'huile jusqu'à coloration.",
+      "Ajouter le poulet grillé et un peu de marinade, laisser mijoter 20 minutes.",
+      "Servir chaud avec du riz blanc."
+    ]
+  },
+  {
+    "id": "r2",
+    "title": "Tarte aux pommes",
+    "category": "Dessert",
+    "imageUrl": "https://picsum.photos/seed/r2/800/600",
+    "prepTimeMinutes": 60,
+    "servings": 6,
+    "difficulty": "Facile",
+    "description": "Une pâte croustillante garnie de fines lamelles de pommes caramélisées à la cannelle.",
+    "ingredients": [
+      "1 pâte brisée",
+      "5 pommes",
+      "80 g de sucre",
+      "1 c. à café de cannelle",
+      "2 c. à soupe de beurre fondu"
+    ],
+    "steps": [
+      "Préchauffer le four à 180°C.",
+      "Étaler la pâte dans un moule.",
+      "Disposer les pommes coupées en lamelles.",
+      "Saupoudrer de sucre et de cannelle, arroser de beurre fondu.",
+      "Cuire 35 à 40 minutes jusqu'à coloration dorée."
+    ]
+  },
+  {
+    "id": "r3",
+    "title": "Salade César",
+    "category": "Entrée",
+    "imageUrl": "https://picsum.photos/seed/r3/800/600",
+    "prepTimeMinutes": 20,
+    "servings": 2,
+    "difficulty": "Facile",
+    "description": "Laitue romaine croquante, poulet grillé, copeaux de parmesan et croûtons maison.",
+    "ingredients": [
+      "1 laitue romaine",
+      "1 blanc de poulet grillé",
+      "50 g de parmesan",
+      "1 tranche de pain pour les croûtons",
+      "Sauce César",
+      "Sel, poivre"
+    ],
+    "steps": [
+      "Laver et couper la laitue.",
+      "Préparer les croûtons à la poêle avec un peu d'huile.",
+      "Trancher le poulet grillé.",
+      "Mélanger tous les ingrédients avec la sauce César.",
+      "Ajouter les copeaux de parmesan et servir."
+    ]
+  },
+  {
+    "id": "r4",
+    "title": "Pâtes Carbonara",
+    "category": "Plat principal",
+    "imageUrl": "https://picsum.photos/seed/r4/800/600",
+    "prepTimeMinutes": 25,
+    "servings": 3,
+    "difficulty": "Facile",
+    "description": "La vraie recette italienne : œufs, pecorino, guanciale et poivre noir, sans crème.",
+    "ingredients": [
+      "300 g de spaghetti",
+      "150 g de guanciale (ou lardons)",
+      "3 œufs",
+      "80 g de pecorino râpé",
+      "Poivre noir"
+    ],
+    "steps": [
+      "Cuire les pâtes dans l'eau bouillante salée.",
+      "Faire revenir le guanciale à sec.",
+      "Battre les œufs avec le pecorino et le poivre.",
+      "Égoutter les pâtes et les mélanger hors du feu avec le guanciale.",
+      "Ajouter le mélange œufs/pecorino en remuant vite pour éviter que ça cuise trop."
+    ]
+  },
+  {
+    "id": "r5",
+    "title": "Smoothie mangue-passion",
+    "category": "Boisson",
+    "imageUrl": "https://picsum.photos/seed/r5/800/600",
+    "prepTimeMinutes": 10,
+    "servings": 2,
+    "difficulty": "Facile",
+    "description": "Un smoothie tropical rafraîchissant, parfait pour les journées chaudes.",
+    "ingredients": [
+      "1 mangue mûre",
+      "2 fruits de la passion",
+      "200 ml de lait de coco",
+      "1 c. à soupe de miel",
+      "Glaçons"
+    ],
+    "steps": [
+      "Couper la mangue en morceaux.",
+      "Récupérer la pulpe des fruits de la passion.",
+      "Mixer tous les ingrédients avec les glaçons.",
+      "Servir immédiatement bien frais."
+    ]
+  },
+  {
+    "id": "r6",
+    "title": "Riz sauté aux légumes",
+    "category": "Plat principal",
+    "imageUrl": "https://picsum.photos/seed/r6/800/600",
+    "prepTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "Facile",
+    "description": "Un riz sauté rapide et coloré, idéal pour utiliser des restes de légumes.",
+    "ingredients": [
+      "3 tasses de riz cuit (idéalement de la veille)",
+      "1 carotte",
+      "1 poivron",
+      "100 g de petits pois",
+      "2 œufs",
+      "3 c. à soupe de sauce soja",
+      "2 gousses d'ail"
+    ],
+    "steps": [
+      "Faire revenir l'ail dans l'huile chaude.",
+      "Ajouter les légumes coupés en petits dés et faire sauter 5 minutes.",
+      "Pousser sur le côté, casser les œufs et brouiller.",
+      "Ajouter le riz et la sauce soja, bien mélanger.",
+      "Faire sauter le tout 5 minutes à feu vif."
+    ]
+  },
+  {
+    "id": "r7",
+    "title": "Beignets sucrés",
+    "category": "Dessert",
+    "imageUrl": "https://picsum.photos/seed/r7/800/600",
+    "prepTimeMinutes": 90,
+    "servings": 8,
+    "difficulty": "Moyen",
+    "description": "Des beignets moelleux dorés à la friture, saupoudrés de sucre.",
+    "ingredients": [
+      "500 g de farine",
+      "1 sachet de levure boulangère",
+      "80 g de sucre",
+      "250 ml de lait tiède",
+      "1 œuf",
+      "Huile de friture",
+      "Sucre glace pour la finition"
+    ],
+    "steps": [
+      "Mélanger la farine, la levure et le sucre.",
+      "Ajouter le lait tiède et l'œuf, pétrir jusqu'à obtenir une pâte lisse.",
+      "Laisser reposer 1h à couvert.",
+      "Former des boules et laisser reposer 20 minutes de plus.",
+      "Frire dans l'huile chaude jusqu'à coloration dorée puis saupoudrer de sucre."
+    ]
+  },
+  {
+    "id": "r8",
+    "title": "Soupe de légumes maison",
+    "category": "Entrée",
+    "imageUrl": "https://picsum.photos/seed/r8/800/600",
+    "prepTimeMinutes": 40,
+    "servings": 4,
+    "difficulty": "Facile",
+    "description": "Une soupe réconfortante et légère, entièrement faite maison.",
+    "ingredients": [
+      "2 carottes",
+      "2 pommes de terre",
+      "1 courgette",
+      "1 oignon",
+      "1 L de bouillon de légumes",
+      "Sel, poivre, thym"
+    ],
+    "steps": [
+      "Éplucher et couper tous les légumes en morceaux.",
+      "Faire revenir l'oignon dans un peu d'huile.",
+      "Ajouter les autres légumes et le bouillon.",
+      "Laisser mijoter 25 minutes jusqu'à ce que les légumes soient tendres.",
+      "Mixer et rectifier l'assaisonnement."
+    ]
+  }
+]
